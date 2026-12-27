@@ -35,8 +35,8 @@ Here are some ideas to get you started:
   <a href="https://leetcode.com/nikhilsingh_21/" target="_blank"><img align="center" src="https://assets.leetcode.com/static_assets/marketing/2024-50.gif" alt="jyot" height="200" width="200" /></a>
   <a href="https://leetcode.com/nikhilsingh_21/" target="_blank"><img align="center" src="https://assets.leetcode.com/static_assets/marketing/2024-100.gif" alt="jyot" height="200" width="200" /></a>
    
-  />
-</a>
+  
+
   
   </p>
 
